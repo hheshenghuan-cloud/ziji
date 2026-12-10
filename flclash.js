@@ -100,7 +100,6 @@ function main(config) {
       'RULE-SET,zijign,国内网络',
       'RULE-SET,fakeipfilter_domain,国内网络',
       'RULE-SET,googlefcm,GoogleFCM',
-      'AND,((DST-PORT,443),(NETWORK,UDP)),REJECT',
       'RULE-SET,ai,ChatGPT',
       'RULE-SET,github_domain,GitHub',
       'RULE-SET,youtube_domain,YouTube',
