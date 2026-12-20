@@ -97,6 +97,7 @@ function main(config) {
       'RULE-SET,cn_ip,国内网络',
       'RULE-SET,zijign,国内网络',
       'RULE-SET,fakeipfilter_domain,国内网络',
+      'PROCESS-NAME,tailscaled.exe,DIRECT',
       'RULE-SET,googlefcm,GoogleFCM',
       'RULE-SET,ai,ChatGPT',
       'RULE-SET,github_domain,GitHub',
