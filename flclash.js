@@ -27,7 +27,7 @@ function main(config) {
     secret: 'diyhh',
     profile: {
       'store-selected': true,
-      'store-fake-ip': true
+      'store-fake-ip': false
     },
     sniffer: {
       enable: true,
@@ -60,9 +60,7 @@ function main(config) {
       listen: '0.0.0.0:1053',
       ipv6: false,
       'respect-rules': true,
-      'enhanced-mode': 'fake-ip',
-      'fake-ip-range': '198.18.0.1/16',
-      'fake-ip-filter-mode': 'blacklist',
+      'enhanced-mode': 'redir-host',
       'direct-nameserver-follow-policy': true,
       'nameserver-policy': {
         'rule-set:googlefcm': ['https://8.8.8.8/dns-query']
@@ -71,8 +69,7 @@ function main(config) {
       'proxy-server-nameserver': ['https://dns.alidns.com/dns-query', 'https://doh.pub/dns-query'],
       'proxy-server-nameserver-policy': {'+.v51124-4.qpon': ['tcp://bc0e2d336f8bdb37d44e7f52d7841e3c46c5d23c.9fe06a.fyi:8080']},
       'direct-nameserver': ['https://dns.alidns.com/dns-query', 'https://doh.pub/dns-query'],
-      'nameserver': ['https://8.8.8.8/dns-query', 'https://1.1.1.1/dns-query'],
-      'fake-ip-filter': ['+.push.apple.com', 'mtalk.google.com', 'rule-set:fakeipfilter_domain']
+      'nameserver': ['https://8.8.8.8/dns-query', 'https://1.1.1.1/dns-query']
     },
     'proxy-groups': [
       {name: '默认代理', type: 'select', 'include-all': true, proxies: ['DIRECT'], icon: 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Rocket.png'},
