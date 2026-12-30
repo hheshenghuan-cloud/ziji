@@ -82,7 +82,7 @@ function main(config) {
       {'name': 'OneDrive', 'type': 'select', 'include-all': true, 'proxies': ['默认代理', 'DIRECT'], 'icon': 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/OneDrive.png'},
       {'name': 'Microsoft', 'type': 'select', 'include-all': true, 'proxies': ['默认代理', 'DIRECT'], 'icon': 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Microsoft.png'},
       {'name': 'TikTok', 'type': 'select', 'include-all': true, 'proxies': ['默认代理', 'DIRECT'], 'icon': 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png'},
-      {'name': 'X', 'type': 'select', 'include-all': true, 'proxies': ['默认代理', 'DIRECT'], 'icon': 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/X.png'},
+      {'name': 'X', 'type': 'select', 'include-all': true, 'proxies': ['默认代理', 'DIRECT'], 'icon': 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png'},
       {'name': 'APPLE', 'type': 'select', 'include-all': true, 'proxies': ['默认代理', 'DIRECT'], 'icon': 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png'},
       {'name': 'Telegram', 'type': 'select', 'include-all': true, 'proxies': ['默认代理', 'DIRECT'], 'icon': 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png'},
       {'name': 'NETFLIX', 'type': 'select', 'include-all': true, 'proxies': ['默认代理', 'DIRECT'], 'icon': 'https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Netflix.png'},
