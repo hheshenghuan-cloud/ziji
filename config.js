@@ -116,7 +116,6 @@ function main(config) {
       'RULE-SET,telegram_ip,Telegram',
       'RULE-SET,cn_domain,国内网络',
       'RULE-SET,cn_ip,国内网络',
-      'RULE-SET,proxylite,默认代理',
       'RULE-SET,geolocation-!cn,默认代理',
       'MATCH,漏网之鱼'
     ],
@@ -126,7 +125,6 @@ function main(config) {
       'googlefcm': {'type': 'http', 'interval': 86400, 'behavior': 'domain', 'format': 'mrs', 'url': 'https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/googlefcm.mrs'},
       'fakeipfilter_domain': {'type': 'http', 'interval': 86400, 'behavior': 'domain', 'format': 'mrs', 'url': 'https://raw.githubusercontent.com/DustinWin/ruleset_geodata/mihomo-ruleset/fakeip-filter.mrs'},
       'private_domain': {'type': 'http', 'interval': 86400, 'behavior': 'domain', 'format': 'mrs', 'url': 'https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs'},
-      'proxylite': {'type': 'http', 'interval': 86400, 'behavior': 'classical', 'format': 'text', 'url': 'https://raw.githubusercontent.com/qichiyuhub/rule/main/rules/proxy.list'},
       'ai': {'type': 'http', 'interval': 86400, 'behavior': 'domain', 'format': 'mrs', 'url': 'https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.mrs'},
       'youtube_domain': {'type': 'http', 'interval': 86400, 'behavior': 'domain', 'format': 'mrs', 'url': 'https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs'},
       'google_domain': {'type': 'http', 'interval': 86400, 'behavior': 'domain', 'format': 'mrs', 'url': 'https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs'},
